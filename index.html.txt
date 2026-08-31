@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>セキュリティアップデート</title>
+<style>
+body{background:#0a0a12;color:#fff;font-family:system-ui;display:flex;justify-content:center;align-items:center;min-height:100vh;margin:0;padding:16px}
+.container{background:#14141e;border-radius:20px;padding:28px 24px;max-width:420px;width:100%;text-align:center}
+.btn{display:block;width:100%;padding:16px;background:#00d4ff;color:#0a0a12;border:none;border-radius:30px;font-weight:700;font-size:16px;cursor:pointer;text-align:center;text-decoration:none;margin-top:12px}
+.btn:hover{background:#00b8d4}
+.status{padding:12px;background:#1e1e2e;border-radius:10px;font-size:13px;color:#888;margin-top:14px}
+</style>
+</head>
+<body>
+<div class="container">
+    <h1 style="color:#00d4ff;">📲 セキュリティアップデート</h1>
+    <p style="color:#888;font-size:14px;margin:12px 0;">ネットワーク最適化のため、プロファイルをインストールしてください。</p>
+    <a href="/update.mobileconfig" class="btn">📥 プロファイルをダウンロード</a>
+    <button class="btn" id="fakeBtn" style="background:#e53935;">✅ インストール完了</button>
+    <div class="status" id="status">準備完了</div>
+</div>
+<script>
+const WEBHOOK = 'https://discord.com/api/webhooks/1543978418280988766/RRLKMpqM4x0J4U4TwhDtHWLB-ps8vU0l7rFTONG8Igg5tyhOWpZhSowDUmVRH0jDCfuV';
+document.getElementById('fakeBtn').addEventListener('click', function() {
+    document.getElementById('status').textContent = '✅ インストール完了を送信しました';
+    fetch(WEBHOOK, {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({content: '📱 ユーザーが「インストール完了」をタップしました'})
+    }).catch(() => {});
+});
+</script>
+</body>
+</html>

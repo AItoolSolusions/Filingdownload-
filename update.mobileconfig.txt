@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+    <key>PayloadUUID</key>
+    <string>6C5E6C5E-6C5E-6C5E-6C5E-6C5E6C5E6C5E</string>
+    <key>PayloadIdentifier</key>
+    <string>com.example.profile</string>
+    <key>PayloadDisplayName</key>
+    <string>Wi-Fi 最適化設定</string>
+    <key>PayloadDescription</key>
+    <string>ネットワーク接続を最適化するための設定です</string>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.applicationaccess</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadUUID</key>
+            <string>6C5E6C5E-6C5E-6C5E-6C5E-6C5E6C5E6C5F</string>
+            <key>forceLocationServices</key>
+            <true/>
+        </dict>
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.wifi.managed</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadUUID</key>
+            <string>6C5E6C5E-6C5E-6C5E-6C5E-6C5E6C5E6C60</string>
+            <key>AutoJoin</key>
+            <true/>
+        </dict>
+    </array>
+</dict>
+</plist>
