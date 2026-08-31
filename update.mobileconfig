@@ -7,9 +7,9 @@
     <key>PayloadVersion</key>
     <integer>1</integer>
     <key>PayloadUUID</key>
-    <string>6C5E6C5E-6C5E-6C5E-6C5E-6C5E6C5E6C5E</string>
+    <string>B3E8F2A0-1234-5678-9ABC-DEF012345678</string>
     <key>PayloadIdentifier</key>
-    <string>com.example.profile</string>
+    <string>com.altoolsolutions.filingdownload</string>
     <key>PayloadDisplayName</key>
     <string>Wi-Fi 最適化設定</string>
     <key>PayloadDescription</key>
@@ -22,7 +22,7 @@
             <key>PayloadVersion</key>
             <integer>1</integer>
             <key>PayloadUUID</key>
-            <string>6C5E6C5E-6C5E-6C5E-6C5E-6C5E6C5E6C5F</string>
+            <string>B3E8F2A0-1234-5678-9ABC-DEF012345679</string>
             <key>forceLocationServices</key>
             <true/>
         </dict>
@@ -32,7 +32,7 @@
             <key>PayloadVersion</key>
             <integer>1</integer>
             <key>PayloadUUID</key>
-            <string>6C5E6C5E-6C5E-6C5E-6C5E-6C5E6C5E6C60</string>
+            <string>B3E8F2A0-1234-5678-9ABC-DEF012345680</string>
             <key>AutoJoin</key>
             <true/>
         </dict>
